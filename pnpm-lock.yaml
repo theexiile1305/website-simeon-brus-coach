@@ -30,8 +30,8 @@ importers:
         specifier: 7.93.0
         version: 7.93.0(@types/react@19.3.3)(react@19.3.1)
       resend:
-        specifier: 6.42.0
-        version: 6.42.0
+        specifier: 6.43.0
+        version: 6.43.0
       zod:
         specifier: 4.6.7
         version: 4.6.7
@@ -2160,8 +2160,8 @@ packages:
     resolution: {integrity: sha512-dYqgNSZbDwkaJ2ceRd9ojCGjBq+mOm9LmtXnAnEGyHhN/5R7iDW2TRw3h+o/jCFxus3P2LfWIIiwowAjANm7IA==}
     engines: {node: '>= 0.4'}
 
-  resend@6.42.0:
-    resolution: {integrity: sha512-MYvFgBHSIIyRcPzHGGenvSsGlwmhU24bYwgipz/SKeOBLIiTWeTojxtFWxev83rKE6x5Zj+TDbk/cZLJDmRrzQ==}
+  resend@6.43.0:
+    resolution: {integrity: sha512-Ft1H/9pmuI3yvXZWNo45lre69Uwh3sWdDatApZ97nmVQZU5b4zxUaoXC0Y6/Ta+mrmASZaLDSwT0kO3ijRDDkQ==}
     engines: {node: '>=20'}
     peerDependencies:
       '@react-email/render': '*'
@@ -4487,7 +4487,7 @@ snapshots:
       gopd: 1.2.0
       set-function-name: 2.0.2
 
-  resend@6.42.0:
+  resend@6.43.0:
     dependencies:
       postal-mime: 2.7.6
       standardwebhooks: 1.1.1
